@@ -44,7 +44,7 @@ Advanced Solana arbitrage bot that scans multiple DEXs for profitable opportunit
 
 ### Installation
 ```bash
-git clone https://github.com/insionCEO/Solana-Arbitrage-Bot.git
+git clone https://github.com/touchsky000111/Solana-Arbitrage-Bot.git
 cd Solana-Arbitrage-Bot
 cp config.toml.example config.toml
 ```
